@@ -1,0 +1,15 @@
+from django.shortcuts import render
+
+# Create your views here.
+class Product:
+    id: int
+    slug: str
+    name: str
+    description: str
+    def __init__(self, id, slug, name, description):
+        self.id = id
+        self.slug = slug
+        self.name = name
+        self.description = description
+
+    def __str__(self):
