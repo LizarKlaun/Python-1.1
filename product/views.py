@@ -13,3 +13,7 @@ class Product:
         self.description = description
 
     def __str__(self):
+        return f"""
+            <h1>{self.name}</h1>
+            <p>{self.description}</p>
+        """
